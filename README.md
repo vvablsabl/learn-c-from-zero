@@ -1,5 +1,4 @@
-# learning-C
-Learning C basics and fundamentals.<br>
+# learn-c-from-zero
+A beginner-friendly repository documenting my journey of learning the fundamentals of programming using the C programming language.
 
-This repository is all about my first projects in learning how to program using C.<br>
 
