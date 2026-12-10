@@ -6,4 +6,5 @@ int main(void){
     int y = 8;
 
     printf("Sum: %d\n", x + y);
+    printf("Difference: %d\n", x - y);
 }
