@@ -1,6 +1,9 @@
 # learn-c-from-zero
-A beginner-friendly repository documenting my journey of learning the fundamentals of programming using the C programming language.<br>
+Don't know where to start learning how to program? You're on the right track!
+This is a beginner-friendly repository designed to help you learn the fundamentals of programming using the C language.
 ## about this repository
-This repository is about learning how to program using C from zero knowledge. This includes collections of lessons, simple explanations, code examples, and exercises covering the fundamentals of programming in C.
-
+This repository is about learning how to program using C from zero knowledge. This includes collections of lessons, simple explanations, code examples, and exercises covering the fundamentals of programming in C.<br>
+## Why Did I Create This Repository?
+1. **To reinforce my understanding.** Creating this repository will help me review the concepts I've learned and deepen my understanding of programming.
+2. **To help other beginners.** I want to help others learn and start their programming journey by making fundamental concepts easier to understand. 
 
